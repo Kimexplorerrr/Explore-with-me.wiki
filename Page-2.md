@@ -1,4 +1,4 @@
-Building confidence and unforgettable memories with friends and SSG officers at Aquatica Beach Resort in Bakhawan Daanbantayan, Cebu
+Building confidence and unforgettable memories with friends slash SSG Family at Aquatica Beach Resort in Bakhawan Daanbantayan, Cebu
 #Foundmyconfidence
 ![IMG_2683](https://github.com/Kimexplorerrr/Explore-with-me/assets/170508708/d4fb8aa3-2b19-40d1-9c2f-49d7096a3e0b)
 ![IMG_2224](https://github.com/Kimexplorerrr/Explore-with-me/assets/170508708/3f7781e8-d151-4698-93ec-0e51df41857b)
