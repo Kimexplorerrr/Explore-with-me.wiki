@@ -1,3 +1,4 @@
+01/16/2024.
 Finding peace, confidence and relaxation amidst the serene landscapes of DiaCor Leisure Farm and Resort in Paypay Daanbantayan, Cebu. A day well spent in nature’s embrace.
 #Introvertexplorer
 ![IMG_5649](https://github.com/Kimexplorerrr/Explore-with-me/assets/170508708/095a0194-d4b4-4548-9a8c-2fca39b2700d)
