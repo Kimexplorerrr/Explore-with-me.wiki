@@ -1,3 +1,5 @@
+04/14/2024.
+
 Honoring my friend's birthday at Sadagat Beach Camp Site was truly magical. We enjoyed the breathtaking coastal scenery, shared laughter, and made memories that will last a lifetime. Cheers to many more birthdays and adventures together in such a beautiful setting to my friend.
 
 https://github.com/Kimexplorerrr/Explore-with-
